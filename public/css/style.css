@@ -1,0 +1,204 @@
+#container {
+    width: 100%;
+    background-color: rgb(145, 151, 130);
+
+
+
+}
+
+body {
+    margin: 0%;
+    padding: 0%;
+}
+
+#header {
+    display: flex;
+}
+
+#headfirst {
+    width: 50%;
+}
+
+.navbar {
+    width: 50%;
+}
+
+.navbar ul {
+    display: flex;
+
+}
+
+.navbar ul li {
+    border: 1px solid;
+    border-radius: 7px;
+    margin: 10px;
+    padding: 7px;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+#img {
+    margin: 10px;
+}
+
+
+/* .................login page............. */
+
+#userlogin {
+    height: 300px;
+    width: 270px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid;
+    border-radius: 10px;
+    gap: 5px;
+    font-size: 20px;
+
+}
+
+#login {
+    margin: 20px;
+    justify-items: center;
+}
+
+#loginheading {
+    margin: 10px;
+    margin-left: 0px;
+}
+
+input {
+    padding: 7px;
+    border-radius: 7px;
+    width: 80%;
+}
+
+#loginpara {
+    font-size: 16px;
+}
+
+#loginpara ul {
+    margin: 2px;
+    display: flex;
+    gap: 15px;
+    margin-left: 0%;
+}
+
+#loginpara ul li {
+    list-style: none;
+
+}
+
+#loginbtn {
+    padding: 5px;
+    border-radius: 7px;
+    margin-top: 7px;
+    margin-left: 50px;
+}
+
+/* ................signup............. */
+#center {
+    justify-items: center;
+}
+
+#signup {
+    height: 550px;
+    width: 350px;
+
+
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid;
+    border-radius: 7px;
+}
+
+#signform {
+    display: flex;
+    flex-direction: column;
+    margin: 2px;
+}
+
+#signh2 {
+    margin: 5px;
+}
+
+#signh4 {
+    margin: 2px;
+    align-items: center;
+}
+
+#signpara {
+    margin: 3px;
+}
+
+#middile {
+    justify-items: center;
+}
+
+#signbtn {
+    border-radius: 7px;
+    margin-top: 5px;
+    margin-left: 60px;
+    padding: 5px;
+}
+
+/* ..............footer............ */
+
+
+#footer {
+    display: flex;
+    width: 100%;
+}
+
+
+#footerone {
+    padding: 20px;
+    width: 50%;
+
+}
+
+#footertwo {
+    padding: 20px;
+    width: 50%;
+}
+
+#footerone ul {
+    list-style: none;
+}
+
+#footertwo ul {
+    list-style: none;
+
+}
+
+#footerone ul li {
+
+    color: #fff;
+}
+
+
+
+/* ..............services Api............ */
+#detail {
+    margin-left: 10px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#item {
+    width: 290px;
+    height: 650px;
+    border: 1px solid;
+    border-radius: 7px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.info {
+    margin: 1px;
+}
